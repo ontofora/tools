@@ -1,0 +1,53 @@
+{
+  "skills": {
+    "meta-exec": {
+      "commit": "d122c820c846484e5d9f4a2caf08b4c1a45f8819",
+      "computedHash": "e9e63df46fea415d5c0c14cac2455121130ea396802c4361c545f893c65930d3",
+      "ref": "v0.4.1",
+      "skillPath": "claude-plugin/skills/meta-exec/SKILL.md",
+      "source": "gitkb/meta",
+      "sourceType": "github"
+    },
+    "meta-git": {
+      "commit": "d122c820c846484e5d9f4a2caf08b4c1a45f8819",
+      "computedHash": "8337a2f16475f9f64b5d365a9fbc24b76562dd98eb268b700942fcd3529d6b37",
+      "ref": "v0.4.1",
+      "skillPath": "claude-plugin/skills/meta-git/SKILL.md",
+      "source": "gitkb/meta",
+      "sourceType": "github"
+    },
+    "meta-plugins": {
+      "commit": "d122c820c846484e5d9f4a2caf08b4c1a45f8819",
+      "computedHash": "3824c28389cf2a104fa5f98694e556724153331349b5ecc2c81751d4f5367e8c",
+      "ref": "v0.4.1",
+      "skillPath": "claude-plugin/skills/meta-plugins/SKILL.md",
+      "source": "gitkb/meta",
+      "sourceType": "github"
+    },
+    "meta-safety": {
+      "commit": "d122c820c846484e5d9f4a2caf08b4c1a45f8819",
+      "computedHash": "9f6185052670faf5c7f8db708fda7d45af9dbef1c8c352d26a8ba9733272453b",
+      "ref": "v0.4.1",
+      "skillPath": "claude-plugin/skills/meta-safety/SKILL.md",
+      "source": "gitkb/meta",
+      "sourceType": "github"
+    },
+    "meta-workspace": {
+      "commit": "d122c820c846484e5d9f4a2caf08b4c1a45f8819",
+      "computedHash": "6413b17d9821e8815583efb8878ee890281600850ba7b935c34a7a6fc3be5779",
+      "ref": "v0.4.1",
+      "skillPath": "claude-plugin/skills/meta-workspace/SKILL.md",
+      "source": "gitkb/meta",
+      "sourceType": "github"
+    },
+    "meta-worktree": {
+      "commit": "d122c820c846484e5d9f4a2caf08b4c1a45f8819",
+      "computedHash": "23702bc1313054be84e7b0808ca2280f1a0a9b71bf69939aea9b87953b1e4dfb",
+      "ref": "v0.4.1",
+      "skillPath": "claude-plugin/skills/meta-worktree/SKILL.md",
+      "source": "gitkb/meta",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

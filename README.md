@@ -12,4 +12,6 @@ meta git pull --ff-only                                 # Brings them up to date
 meta git worktree create <name> --repo qms --repo template  # One change, on a branch in each.
 ```
 
+The `meta-*` skills in `.agents/skills` are of the same version as `meta`. After `mise upgrade`, install them again with `npx skills add "gitkb/meta#v<version>"`.
+
 `git clean -ffdx` here deletes the repositories, unpushed work included.
