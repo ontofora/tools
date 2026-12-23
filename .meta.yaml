@@ -1,0 +1,4 @@
+projects:
+  template: https://github.com/ontofora/template.git
+  qms: https://github.com/ontofora/qms.git
+  factory: https://github.com/ontofora/factory.git

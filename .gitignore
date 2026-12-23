@@ -1,0 +1,5 @@
+# Repositories of their own.
+/template/
+/qms/
+/factory/
+/.worktrees/
