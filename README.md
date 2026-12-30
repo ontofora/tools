@@ -14,4 +14,6 @@ meta git worktree create <name> --repo qms --repo template  # One change, on a b
 
 The `meta-*` skills in `.agents/skills` are of the same version as `meta`. After `mise upgrade`, install them again with `npx skills add "gitkb/meta#v<version>"`.
 
+`./protect-main.sh` sets the rules on GitHub that no file in a repository can: who may merge and release, and what `main` needs. An administrator runs it again after a change, or with the name of a new repository.
+
 `git clean -ffdx` here deletes the repositories, unpushed work included.
